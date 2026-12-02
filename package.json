@@ -1,0 +1,41 @@
+{
+  "name": "dsh-linux-fs-acl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Per-conversation read/write file allowlist for DSH on Linux, enforced with bubblewrap.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:NeyKoZv/dsh-sandbox.git"
+  },
+  "homepage": "https://github.com/NeyKoZv/dsh-sandbox#readme",
+  "bugs": {
+    "url": "https://github.com/NeyKoZv/dsh-sandbox/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "sandbox",
+    "bubblewrap",
+    "filesystem",
+    "acl"
+  ]
+}

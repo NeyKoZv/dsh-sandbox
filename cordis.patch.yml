@@ -1,0 +1,6 @@
+# dsh-linux-fs-acl — wrap the mounted sandbox provider's confine()
+# with the bwrap read/write allowlist on Linux.
+- insert:
+    - id: linux-fs-acl
+      name: dsh-linux-fs-acl
+      disabled: !!js process.platform !== 'linux'
